@@ -1,0 +1,35 @@
+<?php
+
+return [
+    'title' => 'Privacy rights',
+    'subtitle' => 'Export your data, request corrections, or ask us to delete your account.',
+    'export' => 'Download my data',
+    'export_help' => 'Get a JSON copy of your account, reports, messages, evidence metadata, and privacy requests.',
+    'request_title' => 'Submit a privacy request',
+    'request_help' => 'Correction and deletion requests are reviewed by our privacy team within :days days.',
+    'type' => 'Request type',
+    'details' => 'What should we correct or delete?',
+    'details_placeholder' => 'Tell us which details are wrong or what you want deleted.',
+    'password' => 'Confirm your password',
+    'password_help' => 'Required for deletion requests.',
+    'deletion_warning' => 'Submitting a deletion request immediately deactivates your account. Contact us during the cooling period if you change your mind.',
+    'submit' => 'Submit request',
+    'request_submitted' => 'Your privacy request has been submitted.',
+    'deletion_requested' => 'Your deletion request has been recorded and your account is now deactivated.',
+    'request_exists' => 'You already have an open request of this type.',
+    'history' => 'Your requests',
+    'history_empty' => 'You have not submitted any privacy requests yet.',
+    'submitted' => 'Submitted',
+    'due' => 'Due',
+    'types' => [
+        'export' => 'Data export',
+        'correction' => 'Correction',
+        'deletion' => 'Deletion',
+    ],
+    'statuses' => [
+        'pending' => 'Pending',
+        'in_review' => 'In review',
+        'completed' => 'Completed',
+        'rejected' => 'Rejected',
+    ],
+];

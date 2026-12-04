@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans: 'Inter', 'Noto Sans Bengali', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+        'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-bangla: 'Noto Sans Bengali', 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+    --color-navy-50: #eef3f9;
+    --color-navy-100: #d7e2f0;
+    --color-navy-200: #b0c4de;
+    --color-navy-300: #7f9dc2;
+    --color-navy-400: #4f73a1;
+    --color-navy-500: #2f5480;
+    --color-navy-600: #1f3f66;
+    --color-navy-700: #163152;
+    --color-navy-800: #0f2747;
+    --color-navy-900: #0b1f3a;
+    --color-navy-950: #071427;
+
+    --color-teal-50: #ecfdfb;
+    --color-teal-100: #cffaf3;
+    --color-teal-200: #a3f2e8;
+    --color-teal-300: #6ee5d8;
+    --color-teal-400: #35cfc2;
+    --color-teal-500: #14b8a6;
+    --color-teal-600: #0ea5a4;
+    --color-teal-700: #0f766e;
+    --color-teal-800: #115e59;
+    --color-teal-900: #134e4a;
+
+    --color-surface: #f7f9fc;
+    --color-ink: #0b1f3a;
+}
+
+@layer base {
+    :focus-visible {
+        outline: 3px solid var(--color-teal-500);
+        outline-offset: 2px;
+    }
+}
