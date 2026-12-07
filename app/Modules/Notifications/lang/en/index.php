@@ -9,6 +9,7 @@ return [
     'mark_read' => 'Mark read',
     'marked_read' => 'Notification marked as read.',
     'all_read' => 'All notifications marked as read.',
+    'unread' => 'New',
     'open' => 'Open',
     'general' => 'FraudShield BD',
     'general_message' => 'You have a new update.',

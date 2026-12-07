@@ -34,10 +34,14 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
-            ->brandName('FraudShield BD · Admin')
+            ->brandName('FraudShield BD · Admin Ops')
             ->colors([
-                'primary' => Color::Hex('#0B1F3A'),
-                'success' => Color::Hex('#0EA5A4'),
+                'primary' => Color::Hex('#14B8A6'),
+                'success' => Color::Hex('#10B981'),
+                'warning' => Color::Amber,
+                'danger' => Color::Rose,
+                'info' => Color::Sky,
+                'gray' => Color::Slate,
             ])
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\Filament\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\Filament/Pages')

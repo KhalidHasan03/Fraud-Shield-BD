@@ -9,43 +9,43 @@
                 <x-error-summary />
 
                 <div>
-                    <label for="name" class="block text-sm font-semibold text-navy-800 dark:text-navy-100">{{ __('auth.name') }}</label>
+                    <label for="name" class="fs-label">{{ __('auth.name') }}</label>
                     <input id="name" name="name" type="text" value="{{ old('name') }}" required autofocus autocomplete="name"
-                           class="mt-1.5 h-11 w-full rounded-xl border border-navy-200 bg-white px-3.5 text-sm text-navy-900 placeholder:text-navy-400 focus:border-teal-500 focus:outline-none focus:ring-4 focus:ring-teal-500/15 dark:border-navy-700 dark:bg-navy-950 dark:text-white">
+                           class="mt-1.5 h-11 w-full rounded-xl border border-white/10 bg-white/[0.04] px-3.5 text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-500 focus:border-teal-400/50 focus:outline-none focus:ring-4 focus:ring-teal-400/15">
                     <x-field-error for="name" />
                 </div>
 
                 <div>
-                    <label for="email" class="block text-sm font-semibold text-navy-800 dark:text-navy-100">{{ __('auth.email') }}</label>
+                    <label for="email" class="fs-label">{{ __('auth.email') }}</label>
                     <input id="email" name="email" type="email" value="{{ old('email') }}" required autocomplete="username"
                            placeholder="{{ __('auth.email_placeholder') }}"
-                           class="mt-1.5 h-11 w-full rounded-xl border border-navy-200 bg-white px-3.5 text-sm text-navy-900 placeholder:text-navy-400 focus:border-teal-500 focus:outline-none focus:ring-4 focus:ring-teal-500/15 dark:border-navy-700 dark:bg-navy-950 dark:text-white">
+                           class="mt-1.5 h-11 w-full rounded-xl border border-white/10 bg-white/[0.04] px-3.5 text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-500 focus:border-teal-400/50 focus:outline-none focus:ring-4 focus:ring-teal-400/15">
                     <x-field-error for="email" />
                 </div>
 
                 <div>
-                    <label for="password" class="block text-sm font-semibold text-navy-800 dark:text-navy-100">{{ __('auth.password') }}</label>
+                    <label for="password" class="fs-label">{{ __('auth.password') }}</label>
                     <input id="password" name="password" type="password" required autocomplete="new-password"
-                           class="mt-1.5 h-11 w-full rounded-xl border border-navy-200 bg-white px-3.5 text-sm text-navy-900 placeholder:text-navy-400 focus:border-teal-500 focus:outline-none focus:ring-4 focus:ring-teal-500/15 dark:border-navy-700 dark:bg-navy-950 dark:text-white">
-                    <p class="mt-1 text-xs text-navy-400 dark:text-navy-300">{{ __('auth.new_password_subtitle') }}</p>
+                           class="mt-1.5 h-11 w-full rounded-xl border border-white/10 bg-white/[0.04] px-3.5 text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-500 focus:border-teal-400/50 focus:outline-none focus:ring-4 focus:ring-teal-400/15">
+                    <p class="mt-1 text-xs text-slate-500">{{ __('auth.new_password_subtitle') }}</p>
                     <x-field-error for="password" />
                 </div>
 
                 <div>
-                    <label for="password_confirmation" class="block text-sm font-semibold text-navy-800 dark:text-navy-100">{{ __('auth.confirm_password') }}</label>
+                    <label for="password_confirmation" class="fs-label">{{ __('auth.confirm_password') }}</label>
                     <input id="password_confirmation" name="password_confirmation" type="password" required autocomplete="new-password"
-                           class="mt-1.5 h-11 w-full rounded-xl border border-navy-200 bg-white px-3.5 text-sm text-navy-900 placeholder:text-navy-400 focus:border-teal-500 focus:outline-none focus:ring-4 focus:ring-teal-500/15 dark:border-navy-700 dark:bg-navy-950 dark:text-white">
+                           class="mt-1.5 h-11 w-full rounded-xl border border-white/10 bg-white/[0.04] px-3.5 text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-500 focus:border-teal-400/50 focus:outline-none focus:ring-4 focus:ring-teal-400/15">
                     <x-field-error for="password_confirmation" />
                 </div>
 
-                <button type="submit" class="inline-flex h-11 w-full items-center justify-center rounded-xl bg-teal-600 px-5 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-700 focus:outline-none focus:ring-4 focus:ring-teal-500/25">
+                <button type="submit" class="inline-flex h-11 w-full items-center justify-center rounded-xl bg-teal-500 px-5 text-sm font-semibold text-[#042f2e] shadow-lg shadow-teal-500/20 transition hover:bg-teal-400 focus:outline-none focus:ring-4 focus:ring-teal-400/20">
                     {{ __('auth.create_account') }}
                 </button>
             </form>
 
-            <p class="mt-6 text-center text-sm text-navy-500 dark:text-navy-300">
+            <p class="mt-6 text-center text-sm text-slate-400">
                 {{ __('auth.already_registered') }}
-                <a href="{{ route('login') }}" class="font-semibold text-teal-700 hover:text-teal-800 dark:text-teal-300">{{ __('auth.login') }}</a>
+                <a href="{{ route('login') }}" class="font-semibold text-teal-300 hover:text-teal-200">{{ __('auth.login') }}</a>
             </p>
         </x-auth-card>
     </div>

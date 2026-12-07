@@ -209,6 +209,20 @@ it('verifies an email using a signed link', function (): void {
     expect($user->fresh()->hasVerifiedEmail())->toBeTrue();
 });
 
+it('verifies an email from a signed link without being logged in', function (): void {
+    $user = User::factory()->unverified()->create();
+
+    $url = URL::temporarySignedRoute('verification.verify', now()->addMinutes(60), [
+        'id' => $user->getKey(),
+        'hash' => sha1($user->email),
+    ]);
+
+    $this->get($url)
+        ->assertRedirect(route('login'));
+
+    expect($user->fresh()->hasVerifiedEmail())->toBeTrue();
+});
+
 it('resends the verification email', function (): void {
     Notification::fake();
 
